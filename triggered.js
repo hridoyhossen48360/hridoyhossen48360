@@ -105,10 +105,7 @@ module.exports = {
         "💢 𝗧𝗥𝗜𝗚𝗚𝗘𝗥𝗘𝗗 𝗔𝗟𝗘𝗥𝗧 💢",
         "━━━━━━━━━━━━━",
         pick(LINES).replace("{name}", name),
-        "",
-        `🔥 রাগ: ${"▰".repeat(filled)}${"▱".repeat(10 - filled)} ${percent}%`,
-        "━━━━━━━━━━━━━",
-        "💫 𝗧𝗢𝗥𝗨 𝗖𝗛𝗔𝗡"
+        ""
       ].join("\n");
 
       await message.reply({ body, attachment: fs.createReadStream(file) });
